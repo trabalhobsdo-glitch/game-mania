@@ -28,7 +28,7 @@ export const store = {
     instagram: '',
     /** Perfil do TikTok (URL completa). */
     tiktok: 'https://www.tiktok.com/@gamemania',
-    email: 'gamemania@gmail.com',
+    email: 'gamemaniabr@mail.com',
     hours: 'Sempre aberto',
   },
 
