@@ -118,6 +118,11 @@ export function Footer() {
               PlayStation e DualSense são marcas de seus respectivos proprietários. A {store.name} é uma loja independente e não é
               afiliada à Sony Interactive Entertainment.
             </p>
+            <p>
+              <Link href="/rastreio" className="text-[11px] text-white/35 transition hover:text-accent">
+                Rastreio
+              </Link>
+            </p>
           </div>
           <ul className="flex flex-wrap gap-2" aria-label="Formas de pagamento">
             {enabledPaymentMethods().map((m) => (
