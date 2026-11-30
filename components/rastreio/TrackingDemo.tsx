@@ -68,7 +68,7 @@ export function TrackingDemo() {
                 </div>
                 <div>
                   <dt className="text-xs text-white/50">Previsão de entrega</dt>
-                  <dd>Em até 3 dias úteis</dd>
+                  <dd>Em até 6 dias úteis</dd>
                 </div>
               </dl>
             </div>
