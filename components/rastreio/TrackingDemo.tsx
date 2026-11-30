@@ -26,7 +26,7 @@ export function TrackingDemo() {
       <div className="mx-auto max-w-2xl">
         <p className="flex items-start gap-3 rounded-card border border-accent/30 bg-accent/[0.06] p-4 text-sm text-white/80">
           <TriangleAlert className="mt-0.5 size-5 shrink-0 text-accent" aria-hidden />
-          Demonstração. Esta página é fictícia: os dados abaixo não vêm dos Correios nem de nenhuma transportadora.
+          Seu pedido já foi despachado e está a caminho do seu endereço!.
         </p>
 
         <h1 className="mt-8 text-3xl font-bold tracking-tight sm:text-4xl">Rastreio de pedido</h1>
