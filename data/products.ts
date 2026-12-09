@@ -448,4 +448,42 @@ export const products: Product[] = [
       oplMenu,
     ],
   },
+
+  // ---------------------------------------------------------------- 12
+  {
+    id: 'ps3-slim-500gb',
+    slug: 'ps3-slim-500gb-2-controles-sem-fio',
+    name: 'PlayStation 3 Slim',
+    variant: 'HD 500GB + 2 controles sem fio',
+    category: 'playstation',
+    condition: 'usado', // TODO: EDITAR — confirme se é usado
+    available: true, // TODO: EDITAR — confirme se há estoque
+    price: 359.9,
+    shortDescription: 'PlayStation 3 Slim com HD de 500GB e 2 controles sem fio, pronto para jogar com um amigo.',
+    description: [
+      'PlayStation 3 modelo Slim com HD de 500GB e 2 controles sem fio, pronto para jogar com um amigo.',
+      'Aparelho usado: veja todas as fotos da galeria para conferir o estado real do console e dos controles.',
+    ],
+    features: ['PlayStation 3 modelo Slim', 'HD de 500GB', '2 controles sem fio', 'Produto usado'],
+    includes: [
+      'Console PlayStation 3 Slim',
+      'HD de 500GB',
+      '2 controles sem fio',
+      'Cabos de energia e de vídeo', // TODO: EDITAR — as fotos não mostram os cabos; confirme o que acompanha
+    ],
+    conditionNotes: [
+      'Produto usado, com marcas normais de uso.',
+      'As fotos da galeria mostram o aparelho e os controles.',
+      // TODO: EDITAR — descreva o que foi testado (leitura, controles, saídas) e qualquer detalhe de desgaste.
+    ],
+    // TODO: EDITAR — as fotos 1 e 6 mostram um PS3 Fat (modelo antigo, maior); as demais mostram o Slim.
+    images: [
+      img('ps3-slim-500gb-2-controles-sem-fio', 1, 'PlayStation 3 preto em pé, com dois controles sem fio à frente e um controle na caixa ao lado'),
+      img('ps3-slim-500gb-2-controles-sem-fio', 2, 'PlayStation 3 Slim visto de cima, com controle sem fio Sony à frente'),
+      img('ps3-slim-500gb-2-controles-sem-fio', 3, 'PlayStation 3 Slim sobre o balcão, com controle sem fio Sony à frente'),
+      img('ps3-slim-500gb-2-controles-sem-fio', 4, 'PlayStation 3 Slim sobre o vidro, com controle sem fio Sony ao lado'),
+      img('ps3-slim-500gb-2-controles-sem-fio', 5, 'Lateral do PlayStation 3 Slim com o logo PS3 e o botão de ejetar'),
+      img('ps3-slim-500gb-2-controles-sem-fio', 6, 'PlayStation 3 preto visto de cima, com dois controles sem fio e um controle na caixa ao lado'),
+    ],
+  },
 ];
