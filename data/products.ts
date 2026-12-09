@@ -484,6 +484,6 @@ export const products: Product[] = [
       img('ps3-slim-500gb-2-controles-sem-fio', 4, 'PlayStation 3 Slim sobre o vidro, com controle sem fio Sony ao lado'),
       img('ps3-slim-500gb-2-controles-sem-fio', 5, 'Lateral do PlayStation 3 Slim com o logo PS3 e o botão de ejetar'),
       img('ps3-slim-500gb-2-controles-sem-fio', 6, 'PlayStation 3 preto visto de cima, com dois controles sem fio e um controle na caixa ao lado'),
-    ],
+    ].map((i) => ({ ...i, fit: 'contain' as const })), // fotos inteiras, sem corte (só neste produto)
   },
 ];
